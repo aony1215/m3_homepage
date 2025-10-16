@@ -1,0 +1,32 @@
+# ====== General ======
+.DS_Store
+*.log
+*.tmp
+.env
+*.bak
+*.swp
+
+# ====== Node.js / Frontend ======
+node_modules/
+dist/
+build/
+.cache/
+coverage/
+npm-debug.log*
+
+# ====== Next.js / React ======
+.next/
+out/
+.vercel/
+.vscode/
+*.local
+
+# ====== Python / FastAPI ======
+__pycache__/
+*.pyc
+.venv/
+.envrc
+
+# ====== System / IDE ======
+.idea/
+*.iml
